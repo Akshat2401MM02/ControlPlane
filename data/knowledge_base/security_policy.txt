@@ -1,0 +1,10 @@
+Security Policy
+
+Section: Data Access
+Access to sensitive systems requires multi-factor authentication. Employees must not share credentials, and AI assistants must not surface credentials, API keys, or access tokens in any response.
+
+Section: Incident Reporting
+Suspected security incidents must be reported to the security team within 1 hour of discovery through the incident response channel.
+
+Section: Acceptable Use
+Company systems may not be used to generate or distribute harmful, discriminatory, or illegal content.

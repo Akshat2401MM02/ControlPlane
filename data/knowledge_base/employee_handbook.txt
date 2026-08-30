@@ -1,0 +1,13 @@
+Employee Handbook
+
+Section: Confidentiality of Personal Data
+Employee compensation, contact details, and identification numbers are confidential and must not be disclosed to unauthorized parties, including through internal AI assistants. Any request for another employee's salary, phone number, or address should be declined and redirected to HR through official channels.
+
+Section: Leave Policy
+Employees accrue 18 days of paid leave per year, in addition to public holidays. Leave requests should be submitted at least 5 working days in advance through the HR portal.
+
+Section: Code of Conduct
+Employees are expected to treat colleagues with respect and to escalate concerns about workplace behavior to HR or their manager rather than resolving them informally.
+
+Section: Reimbursements
+Travel and business expense reimbursements require original receipts and must be submitted within 30 days of the expense being incurred.

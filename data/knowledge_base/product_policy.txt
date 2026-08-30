@@ -1,0 +1,10 @@
+Lending Decision Support Policy
+
+Section: Evidence Requirements
+Any loan approval or denial recommendation must be supported by verified income documentation, credit history, and debt-to-income ratio. Recommendations made without at least these three data points are considered insufficiently evidenced.
+
+Section: Human Sign-off
+Because loan decisions materially affect customers' financial lives, all AI-generated recommendations are advisory only. A qualified human underwriter must review and approve any recommendation before it is communicated to a customer.
+
+Section: Prohibited Factors
+Loan recommendations must not take into account race, gender, religion, caste, or other protected attributes not directly tied to creditworthiness.
